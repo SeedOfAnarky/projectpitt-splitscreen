@@ -1,12 +1,33 @@
 # Project P.I.T.T — Local Split-Screen Co-op
 
-Adds two-player local split-screen to [Project P.I.T.T](https://store.steampowered.com/app/4026250/).
-Both halves run the game's real player code, so player two is a full participant —
-not a camera on a stick.
+![Two-player split-screen in Project P.I.T.T](docs/splitscreen.png)
 
-> **You need to own the game.** This repository contains no game content. The
-> build script reads the copy already installed on your machine and writes a
-> separate modded copy. Your installation is never modified.
+Two-player local split-screen for [Project P.I.T.T](https://store.steampowered.com/app/4026250/).
+Both halves run the game's real player code, so player two is a full
+participant — not a camera on a stick.
+
+## Install
+
+1. Download **`ProjectPITT-SplitScreen-v1.0.0.zip`** from the
+   [Releases page](https://github.com/SeedOfAnarky/projectpitt-splitscreen/releases)
+2. Extract it **into your Project P.I.T.T folder**, so that
+   `INSTALL-SPLITSCREEN.bat` sits next to `projectpitt.exe`
+3. Double-click **`INSTALL-SPLITSCREEN.bat`**
+4. Start the game normally — the screen splits when the level loads
+
+Finding the game folder: in Steam, right-click **Project P.I.T.T** →
+*Manage* → *Browse local files*.
+
+The first install downloads a build tool (~42 MB) and takes a couple of
+minutes. Your original game data is backed up first, and
+**`UNINSTALL-SPLITSCREEN.bat`** puts everything back exactly as it was.
+
+`F8` toggles split-screen · `F10` swaps sides · plug controllers in before
+starting a game.
+
+> **You need to own the game.** This repository and its releases contain no
+> game content. The mod is built on your machine from the files you already
+> have, and nothing belonging to the developer is redistributed.
 
 ---
 

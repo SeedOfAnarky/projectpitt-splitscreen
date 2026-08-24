@@ -1,0 +1,19 @@
+# Build output. Contains decompiled game sources and a copy of the game's
+# executable and PCK — none of that may ever be committed or redistributed.
+build/
+
+# GDRE Tools, fetched on first run.
+.tools/
+
+# Never commit game content, whatever it lands next to.
+*.pck
+*.exe
+*.dll
+*.gdc
+*.remap
+projectpitt*
+steam_appid.txt
+
+__pycache__/
+*.pyc
+.DS_Store

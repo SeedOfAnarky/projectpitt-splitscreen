@@ -17,3 +17,6 @@ steam_appid.txt
 __pycache__/
 *.pyc
 .DS_Store
+
+# Generated release staging and zip.
+release/

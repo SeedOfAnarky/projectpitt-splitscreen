@@ -31,7 +31,7 @@ not a camera on a stick.
 ## Build it
 
 ```bash
-git clone https://github.com/YOUR-USER/projectpitt-splitscreen.git
+git clone https://github.com/SeedOfAnarky/projectpitt-splitscreen.git
 cd projectpitt-splitscreen
 python build.py
 ```
